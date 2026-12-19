@@ -28,7 +28,7 @@ The Winter School will combine practical workshops with critical perspectives on
 
 - **Narrative prototyping:**  
   **Aakash Johry** (DoD, IIT Delhi)
-  **Juben Basumatary (DoD, IIT Delhi)
+  **Juben Basumatary** (DoD, IIT Delhi)
 
 - **Electronic literature and Twine:** 
   **Shanmugapriya T.** (IIT-ISM Dhanbad)
